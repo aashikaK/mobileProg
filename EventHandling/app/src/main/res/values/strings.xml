@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">EventHandling</string>
+    <string name="click_message">Button Clicked!</string>
+</resources>
